@@ -1,5 +1,7 @@
 Welcome to the E-Goverment wiki!
 
+Big goal: People oriented government.
+
 Issues:
 * A lot services need payment
 * Important services developed too loong time (No communication with people what they want first of all)
