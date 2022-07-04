@@ -1,5 +1,13 @@
 Welcome to the E-Goverment wiki!
 
+Issues:
+* A lot services need payment
+* Important services developed too loong time (No communication with people what they want first of all)
+* Responsibilities of services is not clear
+* No correct connect service with law
+* Very hard start with exist system
+
+
 Goals:
 * Provide ability to interact with government services (in one click)
 * Provide ability to interact with health care (e-recipe, online consultations, recommendation of medicines, e-queue)
